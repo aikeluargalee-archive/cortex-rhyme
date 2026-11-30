@@ -6,49 +6,49 @@
     "distance_metric": "regularized_mahalanobis_dual_lens",
     "instrument": "BTC-USDT-SWAP",
     "status": "live",
-    "as_of_utc": "2026-11-30T00:00:00Z",
-    "generated_at_utc": "2026-11-30T01:12:58Z",
+    "as_of_utc": "2026-11-30T09:00:00Z",
+    "generated_at_utc": "2026-11-30T10:22:47Z",
     "history_sources": [
       "OKX Public v5 Keyless Archive"
     ],
     "disclaimer": "Observational historical statistics only. Not a prediction or financial advice."
   },
   "current_state": {
-    "btc_price": 60166.1,
+    "btc_price": 59240.1,
     "regime_context": {
       "trend_regime": "BELOW_200D_SMA",
-      "sma_200d": 71663.23,
-      "distance_from_sma_200d_pct": -16.04
+      "sma_200d": 71626.48,
+      "distance_from_sma_200d_pct": -17.29
     },
     "raw_metrics": {
-      "funding_rate_pct": 0.0051,
-      "basis_bps": -4.55,
-      "oi_delta_24h_pct": -1.94,
-      "gk_vol_24h_ann_pct": 60.03,
-      "taker_buy_ratio": 0.5079,
-      "live_l2_imbalance": 0.9842
+      "funding_rate_pct": 0.0057,
+      "basis_bps": -4.61,
+      "oi_delta_24h_pct": -0.71,
+      "gk_vol_24h_ann_pct": 64.38,
+      "taker_buy_ratio": 0.4876,
+      "live_l2_imbalance": -0.2014
     },
     "z_vector": {
-      "funding_rate": 0.435,
-      "basis_bps": -0.043,
-      "oi_delta_24h": -0.649,
-      "gk_vol_24h": 0.09,
-      "taker_buy_ratio": 0.073
+      "funding_rate": 0.661,
+      "basis_bps": -0.163,
+      "oi_delta_24h": -0.199,
+      "gk_vol_24h": 0.383,
+      "taker_buy_ratio": -0.304
     }
   },
   "diagnostics": {
     "analogues_found": 20,
     "target_k": 20,
-    "history_days": 72.5,
-    "baseline_hours_evaluated": 1666,
+    "history_days": 72.8,
+    "baseline_hours_evaluated": 1675,
     "sample_quality": "moderate",
-    "avg_vector_distance": 0.548,
-    "funding_basis_correlation": 0.227,
-    "conditional_ev_24h_pct": -0.545,
+    "avg_vector_distance": 0.596,
+    "funding_basis_correlation": 0.221,
+    "conditional_ev_24h_pct": -0.47,
     "posture_verdict": "NEUTRAL_CHOP",
     "regime_analogues_found": 13,
     "regime_sample_quality": "moderate",
-    "regime_avg_distance": 1.283,
+    "regime_avg_distance": 1.156,
     "embargo_hours": 72,
     "declustering_hours": 24,
     "active_lens": "5D_MICROSTRUCTURE",
@@ -57,45 +57,45 @@
   },
   "after_similar_setups": {
     "4h": {
-      "median_pct": -0.03,
-      "up_share": 45.0,
-      "median_up_pct": 0.38,
-      "median_down_pct": -0.56,
-      "tail_skew_ratio": 0.68
+      "median_pct": 0.0,
+      "up_share": 50.0,
+      "median_up_pct": 0.31,
+      "median_down_pct": -0.54,
+      "tail_skew_ratio": 0.57
     },
     "24h": {
-      "median_pct": -0.43,
-      "up_share": 45.0,
-      "median_up_pct": 0.56,
-      "median_down_pct": -1.45,
-      "tail_skew_ratio": 0.39
+      "median_pct": -0.11,
+      "up_share": 50.0,
+      "median_up_pct": 0.92,
+      "median_down_pct": -1.86,
+      "tail_skew_ratio": 0.5
     },
     "72h": {
-      "median_pct": -1.24,
+      "median_pct": -0.98,
       "up_share": 35.0,
       "median_up_pct": 0.89,
-      "median_down_pct": -2.24,
-      "tail_skew_ratio": 0.4
+      "median_down_pct": -2.59,
+      "tail_skew_ratio": 0.34
     }
   },
   "baseline_all_hours": {
     "4h": {
       "median_pct": -0.02,
-      "up_share": 48.4,
+      "up_share": 48.5,
       "median_up_pct": 0.35,
       "median_down_pct": -0.39,
-      "tail_skew_ratio": 0.9
+      "tail_skew_ratio": 0.91
     },
     "24h": {
-      "median_pct": -0.14,
-      "up_share": 45.7,
+      "median_pct": -0.16,
+      "up_share": 45.5,
       "median_up_pct": 0.81,
-      "median_down_pct": -1.3,
+      "median_down_pct": -1.31,
       "tail_skew_ratio": 0.62
     },
     "72h": {
-      "median_pct": -1.03,
-      "up_share": 34.3,
+      "median_pct": -1.04,
+      "up_share": 34.1,
       "median_up_pct": 1.23,
       "median_down_pct": -2.09,
       "tail_skew_ratio": 0.59
@@ -103,168 +103,168 @@
   },
   "edge_vs_baseline": {
     "4h": {
-      "up_share_lift_pts": -3.4,
-      "median_lift_pct": -0.01
+      "up_share_lift_pts": 1.5,
+      "median_lift_pct": 0.02
     },
     "24h": {
-      "up_share_lift_pts": -0.7,
-      "median_lift_pct": -0.29
+      "up_share_lift_pts": 4.5,
+      "median_lift_pct": 0.05
     },
     "72h": {
-      "up_share_lift_pts": 0.7,
-      "median_lift_pct": -0.21
+      "up_share_lift_pts": 0.9,
+      "median_lift_pct": 0.06
     }
   },
   "regime_matched_setups": {
     "4h": {
-      "median_pct": -0.01,
-      "up_share": 46.2,
-      "median_up_pct": 0.85,
-      "median_down_pct": -0.86,
-      "tail_skew_ratio": 1.0
+      "median_pct": -0.06,
+      "up_share": 38.5,
+      "median_up_pct": 0.36,
+      "median_down_pct": -0.58,
+      "tail_skew_ratio": 0.62
     },
     "24h": {
-      "median_pct": -1.47,
-      "up_share": 30.8,
-      "median_up_pct": 3.19,
-      "median_down_pct": -1.89,
-      "tail_skew_ratio": 1.68
+      "median_pct": -0.9,
+      "up_share": 46.2,
+      "median_up_pct": 2.19,
+      "median_down_pct": -2.8,
+      "tail_skew_ratio": 0.78
     },
     "72h": {
-      "median_pct": -1.51,
+      "median_pct": -3.31,
       "up_share": 30.8,
       "median_up_pct": 1.94,
-      "median_down_pct": -3.4,
-      "tail_skew_ratio": 0.57
+      "median_down_pct": -4.1,
+      "tail_skew_ratio": 0.47
     }
   },
   "regime_baseline_hours": {
     "4h": {
-      "median_pct": -0.15,
-      "up_share": 41.7,
+      "median_pct": -0.14,
+      "up_share": 42.3,
       "median_up_pct": 0.65,
-      "median_down_pct": -0.69,
-      "tail_skew_ratio": 0.95
+      "median_down_pct": -0.68,
+      "tail_skew_ratio": 0.96
     },
     "24h": {
-      "median_pct": -1.02,
-      "up_share": 38.3,
+      "median_pct": -1.15,
+      "up_share": 37.3,
       "median_up_pct": 1.4,
-      "median_down_pct": -2.25,
-      "tail_skew_ratio": 0.62
+      "median_down_pct": -2.27,
+      "tail_skew_ratio": 0.61
     },
     "72h": {
-      "median_pct": -2.03,
-      "up_share": 21.1,
+      "median_pct": -2.02,
+      "up_share": 20.6,
       "median_up_pct": 1.86,
-      "median_down_pct": -3.27,
-      "tail_skew_ratio": 0.57
+      "median_down_pct": -3.14,
+      "tail_skew_ratio": 0.59
     }
   },
   "regime_edge_vs_baseline": {
     "4h": {
-      "up_share_lift_pts": 4.5,
-      "median_lift_pct": 0.14
+      "up_share_lift_pts": -3.8,
+      "median_lift_pct": 0.08
     },
     "24h": {
-      "up_share_lift_pts": -7.5,
-      "median_lift_pct": -0.45
+      "up_share_lift_pts": 8.9,
+      "median_lift_pct": 0.25
     },
     "72h": {
-      "up_share_lift_pts": 9.7,
-      "median_lift_pct": 0.52
+      "up_share_lift_pts": 10.2,
+      "median_lift_pct": -1.29
     }
   },
   "top_analogues": [
     {
-      "timestamp_utc": "2026-09-25T09:00:00Z",
-      "btc_price": 84539.7,
+      "timestamp_utc": "2026-09-29T02:00:00Z",
+      "btc_price": 82937.0,
       "trend_regime": "ABOVE_200D_SMA",
-      "distance": 0.274,
-      "ret_4h_pct": -0.78,
-      "ret_24h_pct": -0.66,
-      "ret_72h_pct": -2.24
+      "distance": 0.379,
+      "ret_4h_pct": 1.24,
+      "ret_24h_pct": 0.5,
+      "ret_72h_pct": 2.66
     },
     {
-      "timestamp_utc": "2026-11-12T17:00:00Z",
-      "btc_price": 71872.9,
+      "timestamp_utc": "2026-11-11T13:00:00Z",
+      "btc_price": 73769.2,
+      "trend_regime": "ABOVE_200D_SMA",
+      "distance": 0.431,
+      "ret_4h_pct": 0.98,
+      "ret_24h_pct": -1.75,
+      "ret_72h_pct": -9.43
+    },
+    {
+      "timestamp_utc": "2026-11-03T07:00:00Z",
+      "btc_price": 76796.5,
+      "trend_regime": "ABOVE_200D_SMA",
+      "distance": 0.448,
+      "ret_4h_pct": 0.36,
+      "ret_24h_pct": 1.7,
+      "ret_72h_pct": -1.6
+    },
+    {
+      "timestamp_utc": "2026-10-12T23:00:00Z",
+      "btc_price": 81808.0,
+      "trend_regime": "ABOVE_200D_SMA",
+      "distance": 0.463,
+      "ret_4h_pct": 1.82,
+      "ret_24h_pct": 1.62,
+      "ret_72h_pct": 0.47
+    },
+    {
+      "timestamp_utc": "2026-11-19T21:00:00Z",
+      "btc_price": 61514.3,
       "trend_regime": "BELOW_200D_SMA",
-      "distance": 0.309,
-      "ret_4h_pct": -0.48,
-      "ret_24h_pct": -4.11,
-      "ret_72h_pct": -10.2
-    },
-    {
-      "timestamp_utc": "2026-11-03T04:00:00Z",
-      "btc_price": 76915.9,
-      "trend_regime": "ABOVE_200D_SMA",
-      "distance": 0.31,
-      "ret_4h_pct": -0.4,
-      "ret_24h_pct": 0.56,
-      "ret_72h_pct": -1.53
-    },
-    {
-      "timestamp_utc": "2026-10-23T21:00:00Z",
-      "btc_price": 81342.2,
-      "trend_regime": "ABOVE_200D_SMA",
-      "distance": 0.375,
-      "ret_4h_pct": -0.56,
-      "ret_24h_pct": -1.18,
-      "ret_72h_pct": -1.56
+      "distance": 0.466,
+      "ret_4h_pct": 0.05,
+      "ret_24h_pct": -4.12,
+      "ret_72h_pct": -0.96
     },
     {
       "timestamp_utc": "2026-11-16T21:00:00Z",
       "btc_price": 65271.2,
       "trend_regime": "BELOW_200D_SMA",
-      "distance": 0.404,
+      "distance": 0.497,
       "ret_4h_pct": -0.86,
       "ret_24h_pct": -1.45,
       "ret_72h_pct": -5.76
     },
     {
-      "timestamp_utc": "2026-09-29T07:00:00Z",
-      "btc_price": 83944.5,
+      "timestamp_utc": "2026-10-23T22:00:00Z",
+      "btc_price": 80790.5,
       "trend_regime": "ABOVE_200D_SMA",
-      "distance": 0.424,
-      "ret_4h_pct": 0.44,
-      "ret_24h_pct": -0.83,
-      "ret_72h_pct": 2.54
+      "distance": 0.554,
+      "ret_4h_pct": 0.21,
+      "ret_24h_pct": -0.28,
+      "ret_72h_pct": -1.0
+    },
+    {
+      "timestamp_utc": "2026-11-22T06:00:00Z",
+      "btc_price": 59128.0,
+      "trend_regime": "BELOW_200D_SMA",
+      "distance": 0.577,
+      "ret_4h_pct": 2.91,
+      "ret_24h_pct": 3.9,
+      "ret_72h_pct": 0.13
+    },
+    {
+      "timestamp_utc": "2026-11-10T13:00:00Z",
+      "btc_price": 73718.4,
+      "trend_regime": "ABOVE_200D_SMA",
+      "distance": 0.596,
+      "ret_4h_pct": -0.61,
+      "ret_24h_pct": 0.07,
+      "ret_72h_pct": -5.68
     },
     {
       "timestamp_utc": "2026-10-20T03:00:00Z",
       "btc_price": 82098.8,
       "trend_regime": "ABOVE_200D_SMA",
-      "distance": 0.432,
+      "distance": 0.6,
       "ret_4h_pct": -0.71,
       "ret_24h_pct": 0.73,
       "ret_72h_pct": -0.29
-    },
-    {
-      "timestamp_utc": "2026-10-10T08:00:00Z",
-      "btc_price": 82809.9,
-      "trend_regime": "ABOVE_200D_SMA",
-      "distance": 0.533,
-      "ret_4h_pct": -0.04,
-      "ret_24h_pct": 0.23,
-      "ret_72h_pct": 0.89
-    },
-    {
-      "timestamp_utc": "2026-10-21T03:00:00Z",
-      "btc_price": 82694.5,
-      "trend_regime": "ABOVE_200D_SMA",
-      "distance": 0.543,
-      "ret_4h_pct": 0.51,
-      "ret_24h_pct": 0.25,
-      "ret_72h_pct": -2.13
-    },
-    {
-      "timestamp_utc": "2026-10-12T13:00:00Z",
-      "btc_price": 82926.9,
-      "trend_regime": "ABOVE_200D_SMA",
-      "distance": 0.559,
-      "ret_4h_pct": -0.56,
-      "ret_24h_pct": 0.37,
-      "ret_72h_pct": -3.33
     }
   ],
   "lenses": {
@@ -280,60 +280,60 @@
       "diagnostics": {
         "analogues_found": 20,
         "target_k": 20,
-        "history_days": 72.5,
-        "baseline_hours_evaluated": 1666,
+        "history_days": 72.8,
+        "baseline_hours_evaluated": 1675,
         "sample_quality": "moderate",
-        "avg_vector_distance": 0.548,
-        "funding_basis_correlation": 0.227,
-        "conditional_ev_24h_pct": -0.545,
+        "avg_vector_distance": 0.596,
+        "funding_basis_correlation": 0.221,
+        "conditional_ev_24h_pct": -0.47,
         "posture_verdict": "NEUTRAL_CHOP",
         "regime_analogues_found": 13,
         "regime_sample_quality": "moderate",
-        "regime_avg_distance": 1.283,
+        "regime_avg_distance": 1.156,
         "embargo_hours": 72,
         "declustering_hours": 24
       },
       "after_similar_setups": {
         "4h": {
-          "median_pct": -0.03,
-          "up_share": 45.0,
-          "median_up_pct": 0.38,
-          "median_down_pct": -0.56,
-          "tail_skew_ratio": 0.68
+          "median_pct": 0.0,
+          "up_share": 50.0,
+          "median_up_pct": 0.31,
+          "median_down_pct": -0.54,
+          "tail_skew_ratio": 0.57
         },
         "24h": {
-          "median_pct": -0.43,
-          "up_share": 45.0,
-          "median_up_pct": 0.56,
-          "median_down_pct": -1.45,
-          "tail_skew_ratio": 0.39
+          "median_pct": -0.11,
+          "up_share": 50.0,
+          "median_up_pct": 0.92,
+          "median_down_pct": -1.86,
+          "tail_skew_ratio": 0.5
         },
         "72h": {
-          "median_pct": -1.24,
+          "median_pct": -0.98,
           "up_share": 35.0,
           "median_up_pct": 0.89,
-          "median_down_pct": -2.24,
-          "tail_skew_ratio": 0.4
+          "median_down_pct": -2.59,
+          "tail_skew_ratio": 0.34
         }
       },
       "baseline_all_hours": {
         "4h": {
           "median_pct": -0.02,
-          "up_share": 48.4,
+          "up_share": 48.5,
           "median_up_pct": 0.35,
           "median_down_pct": -0.39,
-          "tail_skew_ratio": 0.9
+          "tail_skew_ratio": 0.91
         },
         "24h": {
-          "median_pct": -0.14,
-          "up_share": 45.7,
+          "median_pct": -0.16,
+          "up_share": 45.5,
           "median_up_pct": 0.81,
-          "median_down_pct": -1.3,
+          "median_down_pct": -1.31,
           "tail_skew_ratio": 0.62
         },
         "72h": {
-          "median_pct": -1.03,
-          "up_share": 34.3,
+          "median_pct": -1.04,
+          "up_share": 34.1,
           "median_up_pct": 1.23,
           "median_down_pct": -2.09,
           "tail_skew_ratio": 0.59
@@ -341,168 +341,168 @@
       },
       "edge_vs_baseline": {
         "4h": {
-          "up_share_lift_pts": -3.4,
-          "median_lift_pct": -0.01
+          "up_share_lift_pts": 1.5,
+          "median_lift_pct": 0.02
         },
         "24h": {
-          "up_share_lift_pts": -0.7,
-          "median_lift_pct": -0.29
+          "up_share_lift_pts": 4.5,
+          "median_lift_pct": 0.05
         },
         "72h": {
-          "up_share_lift_pts": 0.7,
-          "median_lift_pct": -0.21
+          "up_share_lift_pts": 0.9,
+          "median_lift_pct": 0.06
         }
       },
       "regime_matched_setups": {
         "4h": {
-          "median_pct": -0.01,
-          "up_share": 46.2,
-          "median_up_pct": 0.85,
-          "median_down_pct": -0.86,
-          "tail_skew_ratio": 1.0
+          "median_pct": -0.06,
+          "up_share": 38.5,
+          "median_up_pct": 0.36,
+          "median_down_pct": -0.58,
+          "tail_skew_ratio": 0.62
         },
         "24h": {
-          "median_pct": -1.47,
-          "up_share": 30.8,
-          "median_up_pct": 3.19,
-          "median_down_pct": -1.89,
-          "tail_skew_ratio": 1.68
+          "median_pct": -0.9,
+          "up_share": 46.2,
+          "median_up_pct": 2.19,
+          "median_down_pct": -2.8,
+          "tail_skew_ratio": 0.78
         },
         "72h": {
-          "median_pct": -1.51,
+          "median_pct": -3.31,
           "up_share": 30.8,
           "median_up_pct": 1.94,
-          "median_down_pct": -3.4,
-          "tail_skew_ratio": 0.57
+          "median_down_pct": -4.1,
+          "tail_skew_ratio": 0.47
         }
       },
       "regime_baseline_hours": {
         "4h": {
-          "median_pct": -0.15,
-          "up_share": 41.7,
+          "median_pct": -0.14,
+          "up_share": 42.3,
           "median_up_pct": 0.65,
-          "median_down_pct": -0.69,
-          "tail_skew_ratio": 0.95
+          "median_down_pct": -0.68,
+          "tail_skew_ratio": 0.96
         },
         "24h": {
-          "median_pct": -1.02,
-          "up_share": 38.3,
+          "median_pct": -1.15,
+          "up_share": 37.3,
           "median_up_pct": 1.4,
-          "median_down_pct": -2.25,
-          "tail_skew_ratio": 0.62
+          "median_down_pct": -2.27,
+          "tail_skew_ratio": 0.61
         },
         "72h": {
-          "median_pct": -2.03,
-          "up_share": 21.1,
+          "median_pct": -2.02,
+          "up_share": 20.6,
           "median_up_pct": 1.86,
-          "median_down_pct": -3.27,
-          "tail_skew_ratio": 0.57
+          "median_down_pct": -3.14,
+          "tail_skew_ratio": 0.59
         }
       },
       "regime_edge_vs_baseline": {
         "4h": {
-          "up_share_lift_pts": 4.5,
-          "median_lift_pct": 0.14
+          "up_share_lift_pts": -3.8,
+          "median_lift_pct": 0.08
         },
         "24h": {
-          "up_share_lift_pts": -7.5,
-          "median_lift_pct": -0.45
+          "up_share_lift_pts": 8.9,
+          "median_lift_pct": 0.25
         },
         "72h": {
-          "up_share_lift_pts": 9.7,
-          "median_lift_pct": 0.52
+          "up_share_lift_pts": 10.2,
+          "median_lift_pct": -1.29
         }
       },
       "top_analogues": [
         {
-          "timestamp_utc": "2026-09-25T09:00:00Z",
-          "btc_price": 84539.7,
+          "timestamp_utc": "2026-09-29T02:00:00Z",
+          "btc_price": 82937.0,
           "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.274,
-          "ret_4h_pct": -0.78,
-          "ret_24h_pct": -0.66,
-          "ret_72h_pct": -2.24
+          "distance": 0.379,
+          "ret_4h_pct": 1.24,
+          "ret_24h_pct": 0.5,
+          "ret_72h_pct": 2.66
         },
         {
-          "timestamp_utc": "2026-11-12T17:00:00Z",
-          "btc_price": 71872.9,
+          "timestamp_utc": "2026-11-11T13:00:00Z",
+          "btc_price": 73769.2,
+          "trend_regime": "ABOVE_200D_SMA",
+          "distance": 0.431,
+          "ret_4h_pct": 0.98,
+          "ret_24h_pct": -1.75,
+          "ret_72h_pct": -9.43
+        },
+        {
+          "timestamp_utc": "2026-11-03T07:00:00Z",
+          "btc_price": 76796.5,
+          "trend_regime": "ABOVE_200D_SMA",
+          "distance": 0.448,
+          "ret_4h_pct": 0.36,
+          "ret_24h_pct": 1.7,
+          "ret_72h_pct": -1.6
+        },
+        {
+          "timestamp_utc": "2026-10-12T23:00:00Z",
+          "btc_price": 81808.0,
+          "trend_regime": "ABOVE_200D_SMA",
+          "distance": 0.463,
+          "ret_4h_pct": 1.82,
+          "ret_24h_pct": 1.62,
+          "ret_72h_pct": 0.47
+        },
+        {
+          "timestamp_utc": "2026-11-19T21:00:00Z",
+          "btc_price": 61514.3,
           "trend_regime": "BELOW_200D_SMA",
-          "distance": 0.309,
-          "ret_4h_pct": -0.48,
-          "ret_24h_pct": -4.11,
-          "ret_72h_pct": -10.2
-        },
-        {
-          "timestamp_utc": "2026-11-03T04:00:00Z",
-          "btc_price": 76915.9,
-          "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.31,
-          "ret_4h_pct": -0.4,
-          "ret_24h_pct": 0.56,
-          "ret_72h_pct": -1.53
-        },
-        {
-          "timestamp_utc": "2026-10-23T21:00:00Z",
-          "btc_price": 81342.2,
-          "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.375,
-          "ret_4h_pct": -0.56,
-          "ret_24h_pct": -1.18,
-          "ret_72h_pct": -1.56
+          "distance": 0.466,
+          "ret_4h_pct": 0.05,
+          "ret_24h_pct": -4.12,
+          "ret_72h_pct": -0.96
         },
         {
           "timestamp_utc": "2026-11-16T21:00:00Z",
           "btc_price": 65271.2,
           "trend_regime": "BELOW_200D_SMA",
-          "distance": 0.404,
+          "distance": 0.497,
           "ret_4h_pct": -0.86,
           "ret_24h_pct": -1.45,
           "ret_72h_pct": -5.76
         },
         {
-          "timestamp_utc": "2026-09-29T07:00:00Z",
-          "btc_price": 83944.5,
+          "timestamp_utc": "2026-10-23T22:00:00Z",
+          "btc_price": 80790.5,
           "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.424,
-          "ret_4h_pct": 0.44,
-          "ret_24h_pct": -0.83,
-          "ret_72h_pct": 2.54
+          "distance": 0.554,
+          "ret_4h_pct": 0.21,
+          "ret_24h_pct": -0.28,
+          "ret_72h_pct": -1.0
+        },
+        {
+          "timestamp_utc": "2026-11-22T06:00:00Z",
+          "btc_price": 59128.0,
+          "trend_regime": "BELOW_200D_SMA",
+          "distance": 0.577,
+          "ret_4h_pct": 2.91,
+          "ret_24h_pct": 3.9,
+          "ret_72h_pct": 0.13
+        },
+        {
+          "timestamp_utc": "2026-11-10T13:00:00Z",
+          "btc_price": 73718.4,
+          "trend_regime": "ABOVE_200D_SMA",
+          "distance": 0.596,
+          "ret_4h_pct": -0.61,
+          "ret_24h_pct": 0.07,
+          "ret_72h_pct": -5.68
         },
         {
           "timestamp_utc": "2026-10-20T03:00:00Z",
           "btc_price": 82098.8,
           "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.432,
+          "distance": 0.6,
           "ret_4h_pct": -0.71,
           "ret_24h_pct": 0.73,
           "ret_72h_pct": -0.29
-        },
-        {
-          "timestamp_utc": "2026-10-10T08:00:00Z",
-          "btc_price": 82809.9,
-          "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.533,
-          "ret_4h_pct": -0.04,
-          "ret_24h_pct": 0.23,
-          "ret_72h_pct": 0.89
-        },
-        {
-          "timestamp_utc": "2026-10-21T03:00:00Z",
-          "btc_price": 82694.5,
-          "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.543,
-          "ret_4h_pct": 0.51,
-          "ret_24h_pct": 0.25,
-          "ret_72h_pct": -2.13
-        },
-        {
-          "timestamp_utc": "2026-10-12T13:00:00Z",
-          "btc_price": 82926.9,
-          "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.559,
-          "ret_4h_pct": -0.56,
-          "ret_24h_pct": 0.37,
-          "ret_72h_pct": -3.33
         }
       ]
     },
@@ -516,39 +516,39 @@
       "diagnostics": {
         "analogues_found": 20,
         "target_k": 20,
-        "history_days": 733.2,
-        "baseline_hours_evaluated": 17357,
+        "history_days": 733.6,
+        "baseline_hours_evaluated": 17366,
         "sample_quality": "solid",
-        "avg_vector_distance": 0.278,
-        "funding_basis_correlation": 0.109,
-        "conditional_ev_24h_pct": -0.545,
+        "avg_vector_distance": 0.317,
+        "funding_basis_correlation": 0.108,
+        "conditional_ev_24h_pct": -0.261,
         "posture_verdict": "NEUTRAL_CHOP",
         "regime_analogues_found": 20,
         "regime_sample_quality": "solid",
-        "regime_avg_distance": 0.461,
+        "regime_avg_distance": 0.672,
         "embargo_hours": 72,
         "declustering_hours": 24
       },
       "after_similar_setups": {
         "4h": {
-          "median_pct": 0.07,
-          "up_share": 60.0,
-          "median_up_pct": 0.38,
-          "median_down_pct": -0.52,
-          "tail_skew_ratio": 0.74
+          "median_pct": 0.23,
+          "up_share": 65.0,
+          "median_up_pct": 0.43,
+          "median_down_pct": -0.67,
+          "tail_skew_ratio": 0.64
         },
         "24h": {
-          "median_pct": -0.02,
-          "up_share": 50.0,
-          "median_up_pct": 0.77,
-          "median_down_pct": -1.86,
-          "tail_skew_ratio": 0.41
+          "median_pct": 0.22,
+          "up_share": 55.0,
+          "median_up_pct": 0.85,
+          "median_down_pct": -1.62,
+          "tail_skew_ratio": 0.52
         },
         "72h": {
-          "median_pct": -0.96,
-          "up_share": 30.0,
-          "median_up_pct": 2.69,
-          "median_down_pct": -2.14,
+          "median_pct": -0.52,
+          "up_share": 35.0,
+          "median_up_pct": 2.03,
+          "median_down_pct": -1.6,
           "tail_skew_ratio": 1.26
         }
       },
@@ -558,11 +558,11 @@
           "up_share": 50.3,
           "median_up_pct": 0.4,
           "median_down_pct": -0.39,
-          "tail_skew_ratio": 1.01
+          "tail_skew_ratio": 1.02
         },
         "24h": {
           "median_pct": 0.02,
-          "up_share": 50.5,
+          "up_share": 50.4,
           "median_up_pct": 1.08,
           "median_down_pct": -1.24,
           "tail_skew_ratio": 0.87
@@ -577,39 +577,39 @@
       },
       "edge_vs_baseline": {
         "4h": {
-          "up_share_lift_pts": 9.7,
-          "median_lift_pct": 0.07
+          "up_share_lift_pts": 14.7,
+          "median_lift_pct": 0.23
         },
         "24h": {
-          "up_share_lift_pts": -0.5,
-          "median_lift_pct": -0.04
+          "up_share_lift_pts": 4.6,
+          "median_lift_pct": 0.2
         },
         "72h": {
-          "up_share_lift_pts": -19.2,
-          "median_lift_pct": -0.9
+          "up_share_lift_pts": -14.2,
+          "median_lift_pct": -0.46
         }
       },
       "regime_matched_setups": {
         "4h": {
-          "median_pct": 0.02,
-          "up_share": 50.0,
-          "median_up_pct": 0.49,
-          "median_down_pct": -0.46,
-          "tail_skew_ratio": 1.05
+          "median_pct": 0.07,
+          "up_share": 55.0,
+          "median_up_pct": 0.39,
+          "median_down_pct": -0.33,
+          "tail_skew_ratio": 1.2
         },
         "24h": {
-          "median_pct": -0.73,
-          "up_share": 30.0,
-          "median_up_pct": 0.78,
-          "median_down_pct": -1.65,
-          "tail_skew_ratio": 0.47
+          "median_pct": -0.78,
+          "up_share": 35.0,
+          "median_up_pct": 1.9,
+          "median_down_pct": -1.45,
+          "tail_skew_ratio": 1.31
         },
         "72h": {
-          "median_pct": -1.02,
-          "up_share": 35.0,
-          "median_up_pct": 2.03,
-          "median_down_pct": -3.32,
-          "tail_skew_ratio": 0.61
+          "median_pct": -1.11,
+          "up_share": 40.0,
+          "median_up_pct": 1.85,
+          "median_down_pct": -2.5,
+          "tail_skew_ratio": 0.74
         }
       },
       "regime_baseline_hours": {
@@ -622,14 +622,14 @@
         },
         "24h": {
           "median_pct": -0.01,
-          "up_share": 49.9,
+          "up_share": 49.8,
           "median_up_pct": 1.19,
           "median_down_pct": -1.39,
           "tail_skew_ratio": 0.85
         },
         "72h": {
           "median_pct": -0.05,
-          "up_share": 49.6,
+          "up_share": 49.5,
           "median_up_pct": 2.27,
           "median_down_pct": -2.36,
           "tail_skew_ratio": 0.96
@@ -637,108 +637,108 @@
       },
       "regime_edge_vs_baseline": {
         "4h": {
-          "up_share_lift_pts": -0.3,
-          "median_lift_pct": 0.02
+          "up_share_lift_pts": 4.7,
+          "median_lift_pct": 0.07
         },
         "24h": {
-          "up_share_lift_pts": -19.9,
-          "median_lift_pct": -0.72
+          "up_share_lift_pts": -14.8,
+          "median_lift_pct": -0.77
         },
         "72h": {
-          "up_share_lift_pts": -14.6,
-          "median_lift_pct": -0.97
+          "up_share_lift_pts": -9.5,
+          "median_lift_pct": -1.06
         }
       },
       "top_analogues": [
         {
-          "timestamp_utc": "2026-11-02T19:00:00Z",
-          "btc_price": 77062.9,
+          "timestamp_utc": "2026-10-12T19:00:00Z",
+          "btc_price": 82823.2,
           "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.126,
-          "ret_4h_pct": -0.35,
-          "ret_24h_pct": 0.68,
-          "ret_72h_pct": -0.96
+          "distance": 0.15,
+          "ret_4h_pct": -1.23,
+          "ret_24h_pct": 0.52,
+          "ret_72h_pct": -0.57
         },
         {
-          "timestamp_utc": "2026-10-21T12:00:00Z",
-          "btc_price": 83462.1,
+          "timestamp_utc": "2026-09-29T07:00:00Z",
+          "btc_price": 83944.5,
           "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.13,
-          "ret_4h_pct": 1.25,
-          "ret_24h_pct": -2.15,
-          "ret_72h_pct": -3.26
+          "distance": 0.184,
+          "ret_4h_pct": 0.44,
+          "ret_24h_pct": -0.83,
+          "ret_72h_pct": 2.54
         },
         {
-          "timestamp_utc": "2026-09-09T01:00:00Z",
-          "btc_price": 78851.0,
+          "timestamp_utc": "2026-08-25T11:00:00Z",
+          "btc_price": 79095.8,
           "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.171,
-          "ret_4h_pct": 0.07,
-          "ret_24h_pct": -1.0,
-          "ret_72h_pct": -2.05
+          "distance": 0.21,
+          "ret_4h_pct": 0.46,
+          "ret_24h_pct": -0.82,
+          "ret_72h_pct": 0.6
         },
         {
-          "timestamp_utc": "2026-10-22T16:00:00Z",
-          "btc_price": 81241.6,
+          "timestamp_utc": "2026-11-04T07:00:00Z",
+          "btc_price": 78105.3,
           "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.178,
-          "ret_4h_pct": -0.0,
-          "ret_24h_pct": 0.54,
-          "ret_72h_pct": -0.58
+          "distance": 0.227,
+          "ret_4h_pct": 0.43,
+          "ret_24h_pct": 2.89,
+          "ret_72h_pct": -2.62
         },
         {
-          "timestamp_utc": "2026-11-26T10:00:00Z",
-          "btc_price": 60484.6,
-          "trend_regime": "BELOW_200D_SMA",
-          "distance": 0.215,
-          "ret_4h_pct": 0.36,
-          "ret_24h_pct": 1.9,
-          "ret_72h_pct": -3.31
-        },
-        {
-          "timestamp_utc": "2026-08-31T17:00:00Z",
-          "btc_price": 78863.8,
+          "timestamp_utc": "2026-08-28T21:00:00Z",
+          "btc_price": 77346.7,
           "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.219,
-          "ret_4h_pct": 0.07,
-          "ret_24h_pct": -2.07,
-          "ret_72h_pct": 2.72
+          "distance": 0.233,
+          "ret_4h_pct": 0.53,
+          "ret_24h_pct": 1.01,
+          "ret_72h_pct": 2.03
         },
         {
           "timestamp_utc": "2026-09-02T13:00:00Z",
           "btc_price": 77119.2,
           "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.231,
+          "distance": 0.237,
           "ret_4h_pct": 0.3,
           "ret_24h_pct": 2.17,
           "ret_72h_pct": 3.18
         },
         {
-          "timestamp_utc": "2026-10-10T08:00:00Z",
-          "btc_price": 82809.9,
+          "timestamp_utc": "2026-09-10T05:00:00Z",
+          "btc_price": 78497.2,
           "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.243,
-          "ret_4h_pct": -0.04,
-          "ret_24h_pct": 0.23,
-          "ret_72h_pct": 0.89
+          "distance": 0.287,
+          "ret_4h_pct": -0.67,
+          "ret_24h_pct": -1.62,
+          "ret_72h_pct": -1.55
         },
         {
-          "timestamp_utc": "2026-11-16T17:00:00Z",
-          "btc_price": 64876.0,
+          "timestamp_utc": "2026-10-22T16:00:00Z",
+          "btc_price": 81241.6,
+          "trend_regime": "ABOVE_200D_SMA",
+          "distance": 0.29,
+          "ret_4h_pct": -0.0,
+          "ret_24h_pct": 0.54,
+          "ret_72h_pct": -0.58
+        },
+        {
+          "timestamp_utc": "2026-11-03T07:00:00Z",
+          "btc_price": 76796.5,
+          "trend_regime": "ABOVE_200D_SMA",
+          "distance": 0.29,
+          "ret_4h_pct": 0.36,
+          "ret_24h_pct": 1.7,
+          "ret_72h_pct": -1.6
+        },
+        {
+          "timestamp_utc": "2026-11-19T20:00:00Z",
+          "btc_price": 62097.7,
           "trend_regime": "BELOW_200D_SMA",
-          "distance": 0.255,
-          "ret_4h_pct": 0.61,
-          "ret_24h_pct": -1.66,
-          "ret_72h_pct": -3.32
-        },
-        {
-          "timestamp_utc": "2026-10-06T13:00:00Z",
-          "btc_price": 86278.8,
-          "trend_regime": "ABOVE_200D_SMA",
-          "distance": 0.268,
-          "ret_4h_pct": -0.68,
-          "ret_24h_pct": -3.64,
-          "ret_72h_pct": -4.28
+          "distance": 0.304,
+          "ret_4h_pct": 0.04,
+          "ret_24h_pct": -5.89,
+          "ret_72h_pct": -1.95
         }
       ]
     }
